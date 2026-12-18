@@ -182,7 +182,100 @@ h3{overflow-wrap:anywhere}
   .hotspot:hover,.hotspot[aria-pressed=true]{transform:none}
 }
 </style>
-</head><body><div style="background:#e4b575;color:#14251f;text-align:center;font:600 13px/1.5 system-ui,sans-serif;padding:7px 12px">Home 2.0 設計預覽 · 非正式網站</div><nav class="nav"><div class="wrap"><a class="brand" href="#top"><span aria-hidden="true" class="brand-mark"><img alt="" decoding="async" data-media-slot="assets/07_Logo/logo.webp" src="https://www.weiweipaigu.com/assets/07_Logo/logo.webp"/></span><span>瑋瑋老師的撒野記事錄</span></a><div aria-label="主選單" class="menu"><a data-site-link="nav_home_url" aria-current="page" href="#top"><span data-site-text="nav_home_label">首頁</span><small>HOME</small></a><a data-site-link="nav_explore_url" href="https://explore.weiweipaigu.com/"><span data-site-text="nav_explore_label">找活動</span><small>EXPLORE</small></a><a data-site-link="nav_calendar_url" href="https://calendar.weiweipaigu.com/"><span data-site-text="nav_calendar_label">找日子</span><small>Calendar</small></a><a data-site-link="nav_about_url" href="https://about.weiweipaigu.com/"><span data-site-text="nav_about_label">瑋瑋老師</span><small>About</small></a></div></div></nav><header class="hero" id="top"><img alt="" class="hero-img" decoding="async" fetchpriority="high" id="heroPhoto" data-media-slot="assets/01_HERO/field-trip.webp" src="https://www.weiweipaigu.com/assets/01_HERO/field-trip.webp"/><video class="hero-img" hidden="" id="heroVideo" muted="" playsinline="" poster="https://www.weiweipaigu.com/assets/01_HERO/field-trip.webp" preload="none"><source src="https://www.weiweipaigu.com/assets/01_HERO/intro.mp4" type="video/mp4"/></video><div class="wrap hero-inner"><div class="field-stamp">FIELD NOTES<br/>TAIWAN<br/>自然觀察</div><div class="kicker">A FIELD JOURNAL FROM TAIWAN · 01</div><h1 data-site-text="hero_title">走進野外，<br/>重新認識世界。</h1><p data-site-text="hero_description">城市裡的森林、夜色中的生命、藏在葉片下的小小宇宙。<br/>跟著瑋瑋老師，把好奇心帶進每一次冒險。</p><a data-site-text="hero_cta_label" data-site-link="hero_cta_url" class="btn" href="#journal">翻開探索記事 <span>↓</span></a><a class="scroll-cue" href="#journal">SCROLL TO EXPLORE <span>↓</span></a></div><div aria-label="首頁影像選擇" class="hero-controls" role="group"><button aria-pressed="false" data-hero="video" type="button">影片</button><button aria-label="夜間草地上的兔子" aria-pressed="false" data-hero="rabbit.webp" type="button">01</button><button aria-label="夜間螢火蟲光跡" aria-pressed="false" data-hero="fireflies.webp" type="button">02</button><button aria-label="戶外探索活動" aria-pressed="true" data-hero="field-trip.webp" type="button">03</button><button aria-label="雨後道路上的鳥" aria-pressed="false" data-hero="road-bird.webp" type="button">04</button><button id="heroAuto" type="button" aria-pressed="true" aria-label="暫停自動輪播">暫停</button></div></header>
+<style id="home-2-editorial-b">
+/* Home 2.0 B — editorial composition, independent preview */
+:root{--editorial-paper:#faf9f5;--editorial-soft:#efede6;--editorial-radius:28px}
+body{background:#faf9f5;color:#14251f}
+.nav{background:#faf9f5f2;color:#14251f;border-bottom:1px solid #14251f14}
+.nav .wrap{min-height:58px}
+.brand-mark{background:transparent}
+.menu a:first-child,.menu a[aria-current=page],.menu a:hover{color:#476e46}
+.hero{display:grid;grid-template-columns:1fr;grid-template-rows:auto minmax(380px,58svh) auto;min-height:0;isolation:auto;align-items:stretch;overflow:hidden;background:#faf9f5;color:var(--ink);padding:0 0 20px}
+.hero:after{display:none}
+.hero-inner{grid-row:1;grid-column:1;position:relative;z-index:1;padding:clamp(56px,8vw,112px) 0 48px;text-align:center;display:flex;flex-direction:column;align-items:center}
+.hero h1{font-size:clamp(3rem,6.3vw,6.5rem);max-width:1000px;line-height:1.1;letter-spacing:-.055em;margin:16px 0 20px}
+.hero p{color:#52624d;max-width:700px;font-size:clamp(1.05rem,1.7vw,1.3rem)}
+.hero .kicker{color:#64765b}
+.hero .btn{background:#315b3f;color:#fffdf5;min-height:48px;padding:12px 28px}
+.hero .btn:hover{background:#244a31}
+.hero-img{position:relative;inset:auto;z-index:auto;grid-column:1;grid-row:2;width:min(calc(100% - 48px),1600px);height:100%;min-height:0;margin:auto;object-fit:cover;border-radius:28px;opacity:1}
+.hero-img[hidden]{display:none}
+.hero #heroVideo{z-index:1}
+.hero .field-stamp{position:static;order:3;width:auto;height:auto;border:0;border-radius:0;transform:none;opacity:1;color:#60735b;font-size:.67rem;margin-top:16px;line-height:1.5;letter-spacing:.14em}
+.hero .field-stamp br{display:none}
+.hero .field-stamp br:after{content:" · "}
+.hero .scroll-cue{position:static;order:4;margin-top:12px;color:#52624d;font-size:.66rem}
+.hero-controls{position:relative;grid-row:3;grid-column:1;left:auto;bottom:auto;justify-self:center;margin:16px auto 0;background:#e9ede3;border:0;color:#14251f;max-width:calc(100% - 32px);padding:5px}
+.hero-controls button{background:transparent;color:#14251f;min-height:40px}
+.hero-controls button[aria-pressed=true]{background:#315b3f;color:#fffdf5}
+.section{padding:clamp(72px,8vw,120px) 0}
+.paper{background:#faf9f5}
+#journal .intro{grid-template-columns:1fr;gap:40px;text-align:center;max-width:1120px}
+#journal .intro>div:first-child{display:flex;flex-direction:column;align-items:center}
+#journal .intro h2{max-width:900px;font-size:clamp(2.8rem,5.5vw,5.5rem)}
+#journal .intro p{max-width:720px;font-size:clamp(1rem,1.5vw,1.2rem)}
+#journal .notebook{background:#efede6;width:100%;max-width:960px;margin-inline:auto}
+#journal .frog-notebook{max-height:580px;object-fit:contain}
+.wildlife{margin-top:80px}
+.wildlife-head h3{font-size:clamp(1.8rem,3.7vw,3.2rem)}
+.wildlife-strip{grid-auto-columns:minmax(280px,calc((100% - 48px)/3.4));gap:20px}
+.wildlife figure{background:#efede6;border-radius:24px}
+.wildlife figure img{aspect-ratio:4/3}
+#habitat{color:#fffdf5;background:#14251f;padding:clamp(88px,10vw,150px) 0}
+#habitat .section-head{flex-direction:column;align-items:center;text-align:center;gap:20px;margin-bottom:36px}
+#habitat .section-head h2{font-size:clamp(2.6rem,5vw,5rem)}
+#habitat .section-head p{max-width:660px}
+#habitat .toggle{align-self:center}
+#habitat .scene,#habitat .forest-progress,#habitat .scene-caption,#habitat .scene-footer{max-width:min(100%,1120px)}
+#habitat .scene-footer{color:#fffdf5}
+section.paper:has(.cards){background:#efede6}
+section.paper:has(.cards) .section-head{align-items:center;text-align:center;flex-direction:column;gap:12px;margin-bottom:44px}
+section.paper:has(.cards) .section-head p{max-width:700px}
+.cards{grid-template-columns:1fr 1fr;grid-template-rows:auto auto;gap:18px}
+.service,.service:first-child{grid-row:auto;min-height:480px;padding:32px;align-items:flex-end}
+.service:first-child{grid-column:1/-1;min-height:540px}
+.service:first-child h3{font-size:clamp(2.5rem,5vw,4.8rem)}
+.service:first-child img{object-position:center 45%}
+.service h3{font-size:clamp(2rem,3.5vw,3.4rem)}
+.service:after{background:linear-gradient(0deg,#0b1c14ef,#0b1c14a8 22%,transparent 76%)}
+.adult-entry{background:#e7ddc6;min-height:220px}
+.album-section{background:#efede6;padding-bottom:75px}
+section.section:has(#routes){background:#faf9f5;color:#14251f}
+section.section:has(#routes) .kicker{color:#526749}
+.route{background:#efede6;color:#14251f}
+.route p{color:#52624d}
+.route-controls button{background:#e7e9e0;color:#14251f}
+.route-controls button:hover{background:#d5ddcf}
+section.paper:has(.about-photo){background:#efede6}
+section.paper:has(.about-photo) .intro{grid-template-columns:1fr 1.2fr;gap:56px}
+section.paper:has(.about-photo) .about-photo{aspect-ratio:5/4}
+.cta{background:#14251f;color:#fffdf5;padding:clamp(100px,12vw,170px) 0}
+.footer{background:#efede6;color:#475945;border-top:1px solid #14251f18}
+@media(max-width:760px){
+.hero{grid-template-rows:auto minmax(290px,43svh) auto}
+.hero-inner{padding:52px 0 32px}
+.hero h1{font-size:clamp(2.6rem,8.5vw,4rem);letter-spacing:-.04em}
+.hero p{font-size:1rem}
+.hero-img{width:calc(100% - 24px);border-radius:20px}
+.hero-controls{margin:12px auto 0}
+.hero .scroll-cue{display:none}
+#journal .intro{gap:24px}
+#journal .intro h2,#habitat .section-head h2{font-size:clamp(2.25rem,7vw,3.5rem)}
+.wildlife-strip{grid-auto-columns:82%;gap:12px}
+.wildlife{margin-top:54px}
+.cards{grid-template-columns:1fr;grid-template-rows:none;gap:12px}
+.service,.service:first-child{grid-column:auto;min-height:360px;padding:24px}
+.service:first-child{min-height:410px}
+.service:first-child h3{font-size:2.5rem}
+.adult-entry{min-height:180px}
+section.paper:has(.about-photo) .intro{grid-template-columns:1fr;gap:28px}
+#habitat{padding:72px 0}
+.cta{padding:84px 0}
+}
+@media(max-width:380px){.hero-controls button{padding:5px 7px}}
+@media(prefers-reduced-motion:reduce){.hero-img,.service img{transition:none}}
+</style>
+</head><body><div style="background:#e4b575;color:#14251f;text-align:center;font:600 13px/1.5 system-ui,sans-serif;padding:7px 12px">Home 2.0 B · Apple × Nature 版面重構預覽</div><nav class="nav"><div class="wrap"><a class="brand" href="#top"><span aria-hidden="true" class="brand-mark"><img alt="" decoding="async" data-media-slot="assets/07_Logo/logo.webp" src="https://www.weiweipaigu.com/assets/07_Logo/logo.webp"/></span><span>瑋瑋老師的撒野記事錄</span></a><div aria-label="主選單" class="menu"><a data-site-link="nav_home_url" aria-current="page" href="#top"><span data-site-text="nav_home_label">首頁</span><small>HOME</small></a><a data-site-link="nav_explore_url" href="https://explore.weiweipaigu.com/"><span data-site-text="nav_explore_label">找活動</span><small>EXPLORE</small></a><a data-site-link="nav_calendar_url" href="https://calendar.weiweipaigu.com/"><span data-site-text="nav_calendar_label">找日子</span><small>Calendar</small></a><a data-site-link="nav_about_url" href="https://about.weiweipaigu.com/"><span data-site-text="nav_about_label">瑋瑋老師</span><small>About</small></a></div></div></nav><header class="hero" id="top"><img alt="" class="hero-img" decoding="async" fetchpriority="high" id="heroPhoto" data-media-slot="assets/01_HERO/field-trip.webp" src="https://www.weiweipaigu.com/assets/01_HERO/field-trip.webp"/><video class="hero-img" hidden="" id="heroVideo" muted="" playsinline="" poster="https://www.weiweipaigu.com/assets/01_HERO/field-trip.webp" preload="none"><source src="https://www.weiweipaigu.com/assets/01_HERO/intro.mp4" type="video/mp4"/></video><div class="wrap hero-inner"><div class="field-stamp">FIELD NOTES<br/>TAIWAN<br/>自然觀察</div><div class="kicker">A FIELD JOURNAL FROM TAIWAN · 01</div><h1 data-site-text="hero_title">走進野外，<br/>重新認識世界。</h1><p data-site-text="hero_description">城市裡的森林、夜色中的生命、藏在葉片下的小小宇宙。<br/>跟著瑋瑋老師，把好奇心帶進每一次冒險。</p><a data-site-text="hero_cta_label" data-site-link="hero_cta_url" class="btn" href="#journal">翻開探索記事 <span>↓</span></a><a class="scroll-cue" href="#journal">SCROLL TO EXPLORE <span>↓</span></a></div><div aria-label="首頁影像選擇" class="hero-controls" role="group"><button aria-pressed="false" data-hero="video" type="button">影片</button><button aria-label="夜間草地上的兔子" aria-pressed="false" data-hero="rabbit.webp" type="button">01</button><button aria-label="夜間螢火蟲光跡" aria-pressed="false" data-hero="fireflies.webp" type="button">02</button><button aria-label="戶外探索活動" aria-pressed="true" data-hero="field-trip.webp" type="button">03</button><button aria-label="雨後道路上的鳥" aria-pressed="false" data-hero="road-bird.webp" type="button">04</button><button id="heroAuto" type="button" aria-pressed="true" aria-label="暫停自動輪播">暫停</button></div></header>
 <section class="section paper" id="journal"><div class="wrap intro"><div class="reveal"><div class="kicker">01 / FIELD NOTES</div><h2 data-site-text="journal_title">慢下來仔細觀察</h2><p data-site-text="journal_description">仔細觀察一隻昆蟲、一片葉子、或是動物留下的痕跡；每個小小的發現，都可以是踏入生態世界的起點。</p><a data-site-text="journal_cta_label" data-site-link="journal_cta_url" class="btn outline" href="#habitat">看看森林裡藏了什麼 ↓</a></div><div class="notebook reveal"><img alt="青蛙自然筆記：眼睛、背部、前肢與後肢。你看見了什麼？" class="frog-notebook" decoding="async" height="1050" loading="lazy" data-media-slot="assets/illustrations/frog-notebook.webp" src="https://www.weiweipaigu.com/assets/illustrations/frog-notebook.webp" width="1400"/></div></div><div class="wrap wildlife reveal"><div class="wildlife-head"><div><div class="kicker">FIELD COLLECTION</div><h3 data-site-text="wildlife_title">發現我們身邊的小生物們。</h3></div><span>左右滑動探索 →</span></div><div aria-label="生物照片圖鑑" class="wildlife-strip" tabindex="0"><figure><img alt="中華珈蟌" decoding="async" loading="lazy" data-media-slot="assets/02_Wildlife/wildlife-01.webp" src="https://www.weiweipaigu.com/assets/02_Wildlife/wildlife-01.webp"/><figcaption data-site-text="wildlife_01_name">中華珈蟌</figcaption><p class="wildlife-description" data-site-text="wildlife_01_description" hidden></p></figure><figure><img alt="印度蜓蜥" decoding="async" loading="lazy" data-media-slot="assets/02_Wildlife/wildlife-02.webp" src="https://www.weiweipaigu.com/assets/02_Wildlife/wildlife-02.webp"/><figcaption data-site-text="wildlife_02_name">印度蜓蜥</figcaption><p class="wildlife-description" data-site-text="wildlife_02_description" hidden></p></figure><figure><img alt="台灣紫嘯鶇" decoding="async" loading="lazy" data-media-slot="assets/02_Wildlife/wildlife-03.webp" src="https://www.weiweipaigu.com/assets/02_Wildlife/wildlife-03.webp"/><figcaption data-site-text="wildlife_03_name">台灣紫嘯鶇</figcaption><p class="wildlife-description" data-site-text="wildlife_03_description" hidden></p></figure><figure><img alt="大綠目天蠶蛾" decoding="async" loading="lazy" data-media-slot="assets/02_Wildlife/wildlife-04.webp" src="https://www.weiweipaigu.com/assets/02_Wildlife/wildlife-04.webp"/><figcaption data-site-text="wildlife_04_name">大綠目天蠶蛾</figcaption><p class="wildlife-description" data-site-text="wildlife_04_description" hidden></p></figure><figure><img alt="大赤鼯鼠" decoding="async" loading="lazy" data-media-slot="assets/02_Wildlife/wildlife-05.webp" src="https://www.weiweipaigu.com/assets/02_Wildlife/wildlife-05.webp"/><figcaption data-site-text="wildlife_05_name">大赤鼯鼠</figcaption><p class="wildlife-description" data-site-text="wildlife_05_description" hidden></p></figure><figure><img alt="洪氏大疣蛛" decoding="async" loading="lazy" data-media-slot="assets/02_Wildlife/wildlife-06.webp" src="https://www.weiweipaigu.com/assets/02_Wildlife/wildlife-06.webp"/><figcaption data-site-text="wildlife_06_name">洪氏大疣蛛</figcaption><p class="wildlife-description" data-site-text="wildlife_06_description" hidden></p></figure><figure><img alt="紅圓翅鍬形蟲" decoding="async" loading="lazy" data-media-slot="assets/02_Wildlife/wildlife-07.webp" src="https://www.weiweipaigu.com/assets/02_Wildlife/wildlife-07.webp"/><figcaption data-site-text="wildlife_07_name">紅圓翅鍬形蟲</figcaption><p class="wildlife-description" data-site-text="wildlife_07_description" hidden></p></figure><figure><img alt="艾氏樹蛙" decoding="async" loading="lazy" data-media-slot="assets/02_Wildlife/wildlife-08.webp" src="https://www.weiweipaigu.com/assets/02_Wildlife/wildlife-08.webp"/><figcaption data-site-text="wildlife_08_name">艾氏樹蛙</figcaption><p class="wildlife-description" data-site-text="wildlife_08_description" hidden></p></figure><figure><img alt="蒼鷺" decoding="async" loading="lazy" data-media-slot="assets/02_Wildlife/wildlife-09.webp" src="https://www.weiweipaigu.com/assets/02_Wildlife/wildlife-09.webp"/><figcaption data-site-text="wildlife_09_name">蒼鷺</figcaption><p class="wildlife-description" data-site-text="wildlife_09_description" hidden></p></figure><figure><img alt="金絲蛇" decoding="async" loading="lazy" data-media-slot="assets/02_Wildlife/wildlife-10.webp" src="https://www.weiweipaigu.com/assets/02_Wildlife/wildlife-10.webp"/><figcaption data-site-text="wildlife_10_name">金絲蛇</figcaption><p class="wildlife-description" data-site-text="wildlife_10_description" hidden></p></figure><figure><img alt="黃喉貂" decoding="async" loading="lazy" data-media-slot="assets/02_Wildlife/wildlife-11.webp" src="https://www.weiweipaigu.com/assets/02_Wildlife/wildlife-11.webp"/><figcaption data-site-text="wildlife_11_name">黃喉貂</figcaption><p class="wildlife-description" data-site-text="wildlife_11_description" hidden></p></figure></div></div></section>
 <section class="section" id="habitat"><div class="wrap"><div class="section-head reveal"><div><div class="kicker">02 / THE HIDDEN WORLD</div><h2 data-site-text="forest_title">同一座森林，<br/>兩個世界。</h2></div><div><p data-site-text="forest_description">切換日夜，找找藏在森林裡的四位居民。點擊動物旁的標記，收集你的觀察紀錄。</p><div aria-label="日夜切換" class="toggle" role="group"><button aria-pressed="true" id="day">☀ 日間</button><button aria-pressed="false" id="night">☾ 夜間</button></div></div></div><div class="scene" data-mode="day" id="scene"><div class="forest-canvas"><img alt="鉛筆彩繪森林，左側日間溪流與倒木、右側夜間樹冠和落葉，藏著四種台灣動物" class="forest-art" decoding="async" height="711" loading="lazy" data-media-slot="assets/illustrations/forest-day-night.webp" src="https://www.weiweipaigu.com/assets/illustrations/forest-day-night.webp" width="1254"/><div aria-hidden="true" class="forest-shade"></div><button aria-label="探索溪流岩石上的動物" aria-pressed="false" class="hotspot" data-key="thrush" data-period="day" style="left:16%;top:72%">+</button><button aria-label="探索倒木上的動物" aria-pressed="false" class="hotspot" data-key="marten" data-period="day" style="left:37%;top:53%">+</button><button aria-label="探索樹冠間的動物" aria-pressed="false" class="hotspot" data-key="squirrel" data-period="night" hidden="" style="left:79%;top:27%">+</button><button aria-label="探索落葉間的動物" aria-pressed="false" class="hotspot" data-key="snake" data-period="night" hidden="" style="left:85%;top:80%">+</button></div></div><div class="forest-progress"><span aria-live="polite" id="discoveryCount">已發現 0 / 4 種生物</span><button id="resetDiscovery" type="button">重新探索 ↻</button></div><div class="scene-footer"><div><div class="kicker" id="modeLabel">INTO THE FOREST</div><h3 id="modeTitle">當陽光穿過樹梢</h3><p id="modeDesc">夜行性動物陸續現身。用光線、聲音與細心觀察，認識白天不容易發現的生命。</p><a data-site-text="forest_cta_label" data-site-link="forest_cta_url" class="btn outline" href="https://explore.weiweipaigu.com/">探索活動路線 →</a></div></div></div></section>
 <section class="section paper"><div class="wrap"><div class="section-head reveal"><div><div class="kicker">03 / CHOOSE YOUR ADVENTURE</div><h2 data-site-text="service_title">今天，想怎麼撒野？</h2></div><p data-site-text="service_description">不論是第一次走進森林，還是想更深入理解自然，都有適合你的探索方式。</p></div><div class="cards reveal"><a data-site-link="family_url" class="service" href="https://explore.weiweipaigu.com/"><img alt="" decoding="async" loading="lazy" onerror="this.classList.add('broken')" data-media-slot="assets/03_family/family-05.webp" src="https://www.weiweipaigu.com/assets/03_family/family-05.webp"/><span class="arrow">↗</span><div><div class="kicker">01 / LITTLE EXPLORERS</div><h3 data-site-text="family_title">親子自然探索</h3><p data-site-text="family_description">讓好奇心成為孩子的第一本自然課本。</p></div></a><a data-site-link="night_url" class="service" href="https://explore.weiweipaigu.com/"><img alt="" decoding="async" loading="lazy" onerror="this.classList.add('broken')" data-media-slot="assets/04_night/night-03.webp" src="https://www.weiweipaigu.com/assets/04_night/night-03.webp"/><span class="arrow">↗</span><div><div class="kicker">02 / AFTER DARK</div><h3 data-site-text="night_title">夜間生態導覽</h3><p data-site-text="night_description">跟著手電筒的光，發現黑暗裡的生命。</p></div></a><a data-site-link="education_url" class="service" href="https://about.weiweipaigu.com/"><img alt="" decoding="async" loading="lazy" onerror="this.classList.add('broken')" data-media-slot="assets/05_education/education-01.webp" src="https://www.weiweipaigu.com/assets/05_education/education-01.webp"/><span class="arrow">↗</span><div><div class="kicker">03 / LEARN TOGETHER</div><h3 data-site-text="education_title">其他活動邀約</h3><p data-site-text="education_description">校園課程、企業講座、客製包團與合作邀約。</p></div></a></div><a class="adult-entry" href="https://explore.weiweipaigu.com/?type=adult"><div><div class="kicker">04 / INDEPENDENT EXPLORERS</div><h3>大人活動</h3><p>不限年齡，適合具備自主活動能力、能獨立參與活動的朋友。</p></div><span class="adult-entry-arrow" aria-hidden="true">↗</span></a></div></section>
